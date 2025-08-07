@@ -1,0 +1,86 @@
+body{
+    background-color: #0c2d88d0;
+    font-family: Arial, sans-serif;
+    color: #1eb386;
+    text-align: center;
+    align-items: center;
+}
+h1{
+    color: #2c3e50;
+    text-align: center;
+}
+
+.nav-links {
+    background-color: darkblue;      /* Match section color */
+    border-radius: 20px;             /* Rounded corners */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Shadow like section */
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;             /* Center vertically */
+    gap: 20px;
+    padding: 10px 0;
+    margin: 20px auto;               /* Center horizontally */
+    max-width: 600px;                /* Prevent stretching */
+    width: 90%;                      /* Responsive width */
+}
+ul{
+     list-style: none;
+    
+    justify-content: left;
+    gap: 20px; /* Adjust spacing as needed */
+    padding: 0;
+    margin-right: 70%;
+    text-align: left;
+}
+li {
+    margin: 0;
+    padding: 0;
+}
+section {
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: darkblue;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    max-width: 600px;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center content horizontally */
+}
+
+.personal_image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover; /* Maintain aspect ratio and fill box */
+    border-radius: 50%;
+    margin-bottom: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.youtube, .instigram, .tiktok {
+    margin: 0 8px;
+    vertical-align: middle;
+}
+
+.section-icons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 10px;
+}
+.section-icons a {
+    color: #fff;
+    font-size: 2rem;
+    margin: 0 8px;
+    transition: color 0.2s;
+    text-decoration: none;
+}
+.section-icons a.youtube:hover { color: #ff0000; }
+.section-icons a.instigram:hover { color: #e1306c; }
+.section-icons a.tiktok:hover { color: #000; }
